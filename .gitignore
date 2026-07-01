@@ -1,0 +1,12 @@
+# Ignore OS specific files
+Thumbs.db
+.DS_Store
+
+# Ignore ALL internal Obsidian configuration and workspace states
+.obsidian/
+
+# Ignore this folder as well
+z.DoNotDelete/
+
+# Ignore any local hardware-specific test files
+*.tmp
